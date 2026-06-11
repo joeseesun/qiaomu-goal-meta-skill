@@ -19,12 +19,14 @@ REQUIRED_MARKER_GROUPS = [
 ]
 
 PLACEHOLDER_PATTERNS = [
-    r"\[[^\]]+\]",
+    r"\[(Outcome|目标结果|目标|TODO|TBD|FILL[_ ]?ME|FIXME|YOUR_[A-Z_]+|placeholder|占位|待补充|待定|xxx+|\.{3,}|命令|产物|证据|不能改变的行为|允许写入的位置|哪些证据)[^\]]*\]",
+    r"<(Outcome|目标|TODO|TBD|FILL[_ ]?ME|YOUR_[A-Z_]+|placeholder|待补充|待定|xxx+)[^>]*>",
     r"\bTBD\b",
     r"\bTODO\b",
-    r"<[^>]+>",
+    r"\bFIXME\b",
     r"待补充",
     r"待定",
+    r"占位符",
 ]
 
 VERIFICATION_EVIDENCE_PATTERNS = [
